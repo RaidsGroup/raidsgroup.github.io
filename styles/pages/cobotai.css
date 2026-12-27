@@ -192,6 +192,31 @@
   grid-template-columns: repeat(3, minmax(0, 1fr));
 }
 
+.cobotai-gallery-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  column-gap: 1rem;
+}
+
+.cobotai-gallery-heading a,
+.cobotai-results a {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
+
+.cobotai-gallery-heading a,
+.cobotai-results .award-card > a {
+  font-size: 0.88rem;
+  font-weight: 600;
+}
+
+.cobotai-gallery-heading a {
+  margin-bottom: 0.45rem;
+}
+
 .cobotai-honors-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -255,9 +280,36 @@
   line-height: 1.5;
 }
 
+#more-recognition {
+  scroll-margin-top: 5rem;
+}
+
+.cobotai-results {
+  margin-top: 1.35rem;
+}
+
+.cobotai-results .award-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.cobotai-results .award-org + .award-org {
+  margin-top: 0.65rem;
+}
+
+.cobotai-results .award-card > a {
+  margin: auto 0 0;
+  padding-top: 1rem;
+}
+
 @media (max-width: 960px) {
   .cobotai-honors-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .cobotai-results .award-card:last-child {
+    grid-column: 1 / -1;
   }
 }
 
